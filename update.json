@@ -1,0 +1,7 @@
+{
+  "version": "1.1.0",
+  "download_url": "https://github.com/yourname/zsm-releases/download/v1.1.0/ZSM_Converter.exe",
+  "changelog": "• Added new GPU support\n• Fixed audio bugs\n• Improved UI",
+  "mandatory": false,
+  "min_version": "1.0.0"
+}
